@@ -1,0 +1,41 @@
+{
+  "name": "infinite-runner",
+  "version": "1.0.0",
+  "description": "Long-running autonomous AI development system",
+  "author": "Infinite Runner Team",
+  "skills": [
+    {
+      "name": "infinite-start",
+      "description": "Initialize a new infinite runner project",
+      "category": "development"
+    },
+    {
+      "name": "infinite-continue",
+      "description": "Continue work on an existing project",
+      "category": "development"
+    },
+    {
+      "name": "infinite-status",
+      "description": "Show project progress status",
+      "category": "development"
+    }
+  ],
+  "commands": [
+    {
+      "command": "/infinite-start <spec.txt>",
+      "description": "Start a new infinite runner project"
+    },
+    {
+      "command": "/infinite-continue",
+      "description": "Continue working on existing project"
+    },
+    {
+      "command": "/infinite-status",
+      "description": "Show current progress"
+    }
+  ],
+  "dependencies": [],
+  "compatibility": {
+    "opencode": ">=1.0.0"
+  }
+}
