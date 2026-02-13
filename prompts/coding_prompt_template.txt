@@ -1,0 +1,22 @@
+# Coding Agent Session
+
+Continue working on: {project_name}
+
+## Progress Status
+- Completed: {completed_count}/{total_count} features
+- Current session: Session #{session_num}
+
+## Instructions
+
+1. Load previous state
+2. Run verification tests
+3. Implement next feature
+4. Update feature status
+5. Commit progress
+
+## Critical Rules
+
+- Only modify "passes" field in feature_list.json
+- Test through actual UI, not just backend
+- Fix broken features before implementing new ones
+- Commit before ending session
