@@ -1,0 +1,13 @@
+{
+  "adapter": "mock",
+  "mode": "standalone",
+  "session": {
+    "timeout_minutes": 30,
+    "max_context": 200000,
+    "context_warning_threshold": 0.8
+  },
+  "features": {
+    "count": 200,
+    "priority": "fundamental_first"
+  }
+}
